@@ -183,9 +183,14 @@ This learning journey represents an important step in my programming development
 
 ---
 
+---
+
+## Connect with Me
+
 **Author:** Shahzaib
 
 **GitHub:** [mshahzaib101-tech](https://github.com/mshahzaib101-tech)
-**LinkedIn:** Shahzaib – LinkedIn Profile
+
+**LinkedIn:** [Shahzaib – LinkedIn Profile](https://www.linkedin.com/in/shahzaib-arshad-20aaba3b5/)
 
 **Repository:** [python-learning-journey](https://github.com/mshahzaib101-tech/python-learning-journey)
