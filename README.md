@@ -186,5 +186,6 @@ This learning journey represents an important step in my programming development
 **Author:** Shahzaib
 
 **GitHub:** [mshahzaib101-tech](https://github.com/mshahzaib101-tech)
+**LinkedIn:** Shahzaib – LinkedIn Profile
 
 **Repository:** [python-learning-journey](https://github.com/mshahzaib101-tech/python-learning-journey)
